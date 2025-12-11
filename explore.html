@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Stocks</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+
+<body class="bg-gray-100  ">
+
+    <div class="bg-gray-800 text-white ">
+        <div class="container flex justify-center items-center">
+            <div class="flex justify-between w-2/6">
+                <img src="logo.png" class="px-4 mt-2 h-16 w-46 ">
+
+            </div>
+            <!-- Search Box -->
+            <div class="flex justify-center items-center w-96">
+                <div class="relative">
+                    <input type="text" placeholder="Search"
+                        class="pl-10 pr-4 py-2 bg-gray-700 rounded-lg focus:outline-none focus:bg-white-900">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center">
+                        <i class="fas fa-search text-gray-400"></i>
+                    </span>
+                </div>
+            </div>
+
+
+            <!--verti-->
+            <div class="flex justify-end ml-auto mr-4 ">
+                <div class="flex justify-end space-x-6 ">
+                    <a href="#" class="flex justify-end hover:text-gray-300 ml-auto">
+                        <i class="fas fa-blog text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+                    <a href="#" class="flex justify-end hover:text-gray-300">
+                        <i class="fas fa-bell text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+                    <a href="#" class="flex justify-end hover:text-gray-300">
+                        <i class="fas fa-user text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+
+
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    </div>
+
+
+    <!-- User Profile -->
+
+    <div class="flex">
+
+        <!-- Vertical Navbar -->
+        <nav class="bg-gray-800 w-56 h-screen">
+            <ul class="py-4">
+
+                <li>
+                    <a href="index.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300 r0unded-md">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Explore</a>
+                </li>
+                <li>
+                    <a href="stocks.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Stocks</a>
+                </li>
+
+                <li>
+                    <a href="learn.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Learnings</a>
+                </li>
+                
+                <li>
+                    <a href="portfolio.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Portfolio</a>
+                </li>
+                
+            </ul>
+        </nav>
+        <!--Best for beginners-->
+        <div class="grid grid-rows">
+            <div class=" p-1 mt-2 ml-4">
+
+
+
+
+                <!--sectors have high 5y cagr-->
+                <div class="text-xl text-bold mt-2 mb-2 font-bold">UpTrends</div>
+
+                <div class="bg-white rounded-lg shadow-xl  h-16 flex">
+
+                    <div class="rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center ">
+                        <span class="text-md font-5xl align-center p-1 ">NHPC</span>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹92.85</span>
+                    </div>
+                    <div class="rounded-lg  shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl  align-center p-1">SJVN</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹120</span>
+                    </div>
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">Vodafone</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹29.08</span>
+                    </div>
+
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">Wipro</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹543.50</span>
+                    </div>
+
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">Zomato</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹156.70</span>
+                    </div>
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">TCS</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹4128</span>
+                    </div>
+
+                    <button
+                        class="rounded-lg shadow-xl border w-34 h-6 mt-5 mr-2 flex items-center justify-center bg-gray-500 text-white">
+                        <span class="text-md font-5xl align-center m-1">></span>
+                    </button>
+
+                </div>
+                <!--top gainers-->
+                <div class="text-xl text-bold mt-2 mb-2 font-bold">Long Term Investments </div>
+
+                <div class="bg-white rounded-lg shadow-xl  h-16 flex">
+
+                    <div class="rounded-lg  border w-34 h-10 m-3 flex items-center justify-center ">
+                        <span class="text-md font-5xl align-center p-1">Bajaj </span>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span
+                            class="text-md font-5xl align-center p-1 text-green-500">+19.28%</span><!--5y aavg return on equity-->
+                    </div>
+                    <div class="rounded-lg  shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl  align-center p-1">Titan</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">+23.76%</span>
+                    </div>
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">SRF</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">+21.38%</span>
+                    </div>
+
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">Suzlon</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">+3.02%</span>
+                    </div>
+
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">PNB</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">+26.9%</span>
+                    </div>
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">NCL</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">+0.89%</span>
+                    </div>
+
+                    <button
+                        class="rounded-lg shadow-xl border w-34 h-6 mt-5 mr-2 flex items-center justify-center bg-gray-500 text-white">
+                        <span class="text-md font-5xl align-center m-1 flex items-center">></span>
+                    </button>
+
+                </div>
+                <!--52w high-->
+                <div class="text-xl text-bold mt-2 mb-2 font-bold">52W High Stocks</div>
+
+                <div class="bg-white rounded-lg shadow-xl  h-16 flex">
+
+                    <div class="rounded-lg  border w-34 h-10 m-3 flex items-center justify-center ">
+                        <span class="text-md font-5xl align-center p-1">SBI</span>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span
+                            class="text-md font-5xl align-center p-1 text-green-500">₹754.75</span><!--5y aavg return on equity-->
+                    </div>
+                    <div class="rounded-lg  shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl  align-center p-1">Zomato</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹156.70</span>
+                    </div>
+                    <div class=" rounded-lg shadow-xl border w-56 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">Federal Bank</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹164.60</span>
+                    </div>
+
+
+
+                    <div class=" rounded-lg shadow-xl border w-64-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">Oil India</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹573.65</span>
+                    </div>
+                    <div class=" rounded-lg shadow-xl border w-34 h-10 m-3 flex items-center justify-center">
+                        <p class="text-md font-5xl align-center p-1">PNB</p>
+                        <span class="text-gray-300 align-center p-1">|</span>
+                        <span class="text-md font-5xl align-center p-1 text-green-500">₹130.15</span>
+                    </div>
+
+
+                    <button
+                        class="rounded-lg shadow-xl border w-34 h-6 mt-5 mr-2 flex items-center justify-center bg-gray-500 text-white">
+                        <span class="text-md font-5xl align-center m-1 flex items-center">></span>
+                    </button>
+
+                </div>
+                <!--BEST FOR BEGII-->
+                <div class="text-xl m-2 font-bold">Best For Beginners</div>
+                <div class="overflow-hidden bg-white border border-gray-300 rounded-lg flex">
+
+                    <div id="slider" class="flex transition-transform duration-300 ease-in-out m-4">
+                        <!-- Card 1 -->
+                        <div class="box w-36 h-36 mr-4 bg-gray-100 shadow-md rounded-lg overflow-hidden mt-2 p-2">
+                            <img src="s1.jpg" alt="Stock 1" class="w-18 h-16 object-cover rounded-t-lg ">
+                            <p class="text-sm mt-2">Infosys</p>
+                            <p class="text-green-500 font-semibold">+1.23%</p>
+
+                        </div>
+                        <!-- Card 2 -->
+                        <div class=" box w-36 h-36 mr-4 bg-gray-100 shadow-md rounded-lg overflow-hidden ml-2 mt-2 p-2">
+                            <img src="s2.jpg" alt="Stock 2" class="w-18 h-16 object-cover rounded-t-lg">
+                            <p class="text-sm mt-2">Bajaj Finserv ltd</p>
+                            <p class="text-green-500 font-semibold">+0.23%</p>
+
+                        </div>
+                        <!-- Card 3 -->
+                        <div class=" box w-36 h-36 mr-4 bg-gray-100 shadow-md rounded-lg overflow-hidden ml-2 mt-2 p-2">
+                            <img src="s3.jpg" alt="Stock 2" class="w-18 h-16 object-cover rounded-t-lg">
+                            <p class="text-sm  mt-2">Tata Consultancy </p>
+                            <p class="text-green-500 font-semibold">+0.14%</p>
+
+                        </div>
+                        <!-- Add more cards here -->
+                        <div class=" box w-46 h-36 mr-4 bg-gray-100 shadow-md rounded-lg overflow-hidden ml-2 mt-2 p-2">
+                            <img src="s5.jpg" alt="Stock 2" class="w-18 h-16 object-cover rounded-t-lg">
+                            <p class="text-sm mt-2">Asian Paints ltd</p>
+                            <p class="text-green-500 font-semibold">+0.22%</p>
+
+                        </div>
+                        <div class=" box w-36 h-36 mr-4 bg-gray-100 shadow-md rounded-lg overflow-hidden ml-2 mt-2 p-2">
+                            <img src="s4.jpg" alt="Stock 2" class="w-18 h-16 object-cover rounded-t-lg">
+                            <p class="text-sm  mt-2">Tata Steel ltd</p>
+                            <p class="text-green-500 font-semibold">+0.78%</p>
+
+                        </div>
+                        <div class=" box w-46 h-36 mr-4 bg-gray-100 shadow-md rounded-lg overflow-hidden ml-2 mt-2 p-2">
+                            <img src="s6.jpg" alt="Stock 2" class="w-18 h-14 object-cover rounded-t-lg mr-2">
+                            <p class="text-sm mt-2">SBI</p>
+                            <p class="text-green-500 font-semibold">+0.40%</p>
+
+                        </div>
+                        <button
+                            class="rounded-lg shadow-xl border w-34 h-6 ml-4 flex items-center justify-center bg-gray-500 text-white">
+                            <span class="text-sm align-center m-1 p-1 flex items-center">></span>
+                        </button>
+
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="grid h-1/2 gap-4 px-2">
+
+            <!--top stocks-->
+            <div class="container mx-auto px-4 py-4 bg-white rounded-lg shadow-xl mt-14">
+                <h1 class="text-xl font-bold mb-2 flex">Seasonal Stocks Findings
+                    <button
+                        class="rounded-lg shadow-xl border  mr-2 flex items-center justify-right bg-gray-500 text-white mx-auto h-6">
+                        <span class="text-sm align-center m-1 flex items-center">See more</span>
+                    </button>
+                </h1>
+                <div class="overflow-x-auto">
+                    <table class="table-auto min-w-full bg-white shadow-md rounded-lg overflow-hidden">
+                        <thead class="bg-gray-200">
+                            <tr>
+                                <th class="px-4 py-2">S.no</th>
+                                <th class="px-4 py-2">Seasons</th>
+                                <th class="px-4 py-2">Month</th>
+                                <th class="px-4 py-2">Stocks</th>
+
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-700">
+                            <tr>
+                                <td class="border px-4 py-2">1</td>
+                                <td class="border px-4 py-2">Summer</td>
+                                <td class="border px-4 py-2">April-June</td>
+                                <td class="border px-4 py-2">Voltas,Hitachi,<br>Whirpool</td>
+
+                            </tr>
+                            <tr>
+                                <td class="border px-4 py-2">2</td>
+                                <td class="border px-4 py-2">Rainy</td>
+                                <td class="border px-4 py-2">July-August </td>
+                                <td class="border px-4 py-2">Chambal,Deepak fertilizers</td>
+
+                            </tr>
+                            <tr>
+                                <td class="border px-4 py-2">3</td>
+                                <td class="border px-4 py-2">Pre Winter</td>
+                                <td class="border px-4 py-2">Sept-Nov</td>
+                                <td class="border px-4 py-2">Asian Paints,All-Chini</td>
+
+                            </tr>
+                            <!-- Add more rows as needed -->
+                            <tr>
+                                <td class="border px-4 py-2">4</td>
+                                <td class="border px-4 py-2">Winter</td>
+                                <td class="border px-4 py-2">Nov-Jan</td>
+                                <td class="border px-4 py-2">Tata Tea,Mcloed</td>
+
+                            </tr>
+                            <tr>
+                                <td class="border px-4 py-2">5</td>
+                                <td class="border px-4 py-2">Post Winter</td>
+                                <td class="border px-4 py-2">Feb-March</td>
+                                <td class="border px-4 py-2">Railways,Agro Based Stocks</td>
+
+
+
+
+                            </tr>
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

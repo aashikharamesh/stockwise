@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concretemixer</title>
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+ 
+  <script src="https://kit.fontawesome.com/1c22f9eb29.js" crossorigin="anonymous"></script>
+</head>
+<body class="bg-emerald-50 font-serif h-auto fixed">
+  <div class="bg-emerald-100 h-screen w-64 fixed top-0 left-52">
+    
+   
+  
+      <!-- Combined Navbar -->
+    <div class="h-screen overflow-y-auto ">
+            <!--bull dozer-->
+            <button class=" shadow-md p-4 ml-5 mr-5 mt-5 hover:shadow-2xl" onclick="navigateTobull()">
+              <img src="bul-removebg-preview.png" alt="bulldozer" class="equipment-img p-2  mr-28 w-28 ml-5 rounded-3xl">
+              Bull Dozer
+            <div id="pump-info" class="equipment-info ">
+             Operation status:Good
+              Predicted Normal
+            </div>
+            </button>
+             <!--excavator-->
+             <button class="shadow-md p-4 ml-5 mr-5 mt-5 hover:shadow-2xl" onclick="navigateToexcavator()">
+              <img src="exca-removebg-preview.png" alt="excavator" class="equipment-img p-2 ml-5 mr-4 w-28 h-28 rounded-full">
+              Excavator
+              <div id="excavator-info" class="equipment-info">
+                Operation status: Good Predicted Abnormal
+              </div>
+            </button>
+           <!--crane-->
+            <button class="shadow-md p-4 ml-5 mr-5 mt-5 hover:shadow-2xl" onclick="navigateTocrane()">
+              <img src="crane-removebg-preview.png" alt="crane" class="equipment-img p-2 ml-5 mr-28 w-28 rounded-3xl">
+              Crane
+            <div id="pump-info" class="equipment-info ">
+              Operation status:Good
+              Predicted Normal
+            </div>
+          </button>
+           <!--concrete mixer-->
+          <button class="shadow-md p-4 ml-5 mr-5 mt-5 hover:shadow-2xl bg-stone-50" onclick="navigateToconcretemixer()">
+            <img src="concrete-removebg-preview.png" alt="bulldozer" class="equipment-img p-2 ml-5 mr-28 w-28 rounded-3xl">
+            Concrete Mixer
+          <div id="pump-info" class="equipment-info ">
+            Operation status:Good
+            Predicted Normal
+          </div>
+        </button>
+         <!--concrete pump-->
+        <button class="shadow-md p-4 ml-5 mr-5 mt-5 hover:shadow-2xl mb-3" onclick="navigateToconcretepump()">
+          <img src="conpump-removebg-preview.png" alt="bulldozer" class="equipment-img ml-6 p-2 mr-28 w-28  rounded-3xl">
+          Concrete pump
+        <div id="pump-info" class="equipment-info ">
+          Operation status:Good
+          Predicted Normal
+        </div>
+        </button>
+
+  </div>
+</div>
+
+
+<!--<"layouting graphs "> -->
+    <div class="grid grid-cols-2 grid-rows-2 gap-8 ml-96">
+    <div id="lineChart" class="border border-gray-300 shadow-lg rounded-md flex justify-center items-center h-48  ml-24 mt-10"></div>
+    <div id="barChart" class="border border-gray-300 shadow-lg rounded-md flex justify-center items-center h-48 mt-10 mr-5"></div>
+    <div class="border border-gray-300 shadow-lg rounded-md ml-24 h-60 flex flex-col ">
+      <h1 class="text-center mt-2 font-bold">Equipment Details</h1>
+      <ul class="ml-5 mt-5 font-sans font-semibold" >
+        <li>Equip ID:EMD345</li>
+        <li>Model Number:D101010</li>
+        <li>No Active Alerts</li>
+      
+        <li>Alert Date: 1 week ago</li>
+        <li>Alert status: Active</li>
+      </ul>
+    </div>
+    
+    <div id="radialBarChart" class="border border-gray-300 shadow-lg rounded-md flex justify-center items-center h-60 mr-5"></div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        // Line Chart Data
+        var lineOptions = {
+          chart: {
+            height: 350,
+            width:400,
+            type: 'line',
+            
+          },
+          series: [{
+            name: 'Cost',
+            data: [1200, 1800, 4800, 1100, 1500]
+          }],
+          xaxis: {
+            categories: ['W1', 'W2', 'W3', 'W4', 'W5']
+          },
+          toolbar: {
+            show: false // Hide the toolbar (icons)
+        },
+          yaxis: {
+            min: 500
+          },
+          title: {
+            text: 'Cost Line Graph',
+            align: 'center'
+          }
+        };
+      
+        // Initialize the line chart
+        var lineChart = new ApexCharts(document.querySelector("#lineChart"), lineOptions);
+        lineChart.render();
+      
+        // Bar Chart Data
+        var barOptions = {
+          series: [{
+            name: 'Runtime',
+            data: [7, 9, 2, 5, 8]
+          }, {
+            name: 'Dtime',
+            data: [3, 2, 8, 5, 2]
+          }],
+          chart: {
+            type: 'bar',
+            height: 350
+          },
+          plotOptions: {
+            bar: {
+              horizontal: false,
+              columnWidth: '55%',
+              endingShape: 'rounded'
+            },
+          },
+          dataLabels: {
+            enabled: false
+          },
+          stroke: {
+            show: true,
+            width: 2,
+            colors: ['transparent']
+          },
+          xaxis: {
+            categories: ['W1', 'W2', 'W3', 'W4', 'W5'],
+          },
+          yaxis: {
+            title: {
+              text: 'Hours'
+            }
+          },
+          fill: {
+            opacity: 1
+          },
+          tooltip: {
+            y: {
+              formatter: function (val) {
+                return val + " hours";
+              }
+            }
+          }
+        };
+      
+        // Initialize the bar chart
+        var barChart = new ApexCharts(document.querySelector("#barChart"), barOptions);
+        barChart.render();
+      
+        // Radial Bar Chart Data
+        var radialBarOptions = {
+          series: [76], // Default value, you can replace it with your calculated percentage
+          chart: {
+            type: 'radialBar',
+            offsetY: -20,
+            height: 350,
+            width: 500,
+            sparkline: {
+              enabled: true
+            }
+          },
+          plotOptions: {
+            radialBar: {
+              startAngle: -90,
+              endAngle: 90,
+              track: {
+                background: "#e7e7e7",
+                strokeWidth: '97%',
+                margin: 5,
+                dropShadow: {
+                  enabled: true,
+                  top: 2,
+                  left: 0,
+                  color: '#999',
+                  opacity: 1,
+                  blur: 2
+                }
+              },
+              dataLabels: {
+                name: {
+                  show: false
+                },
+                value: {
+                  offsetY: -2,
+                  fontSize: '22px'
+                }
+              }
+            }
+          },
+          grid: {
+            padding: {
+              top: -10
+            }
+          },
+          fill: {
+            type: 'gradient',
+            gradient: {
+              shade: 'light',
+              shadeIntensity: 0.4,
+              inverseColors: false,
+              opacityFrom: 1,
+              opacityTo: 1,
+              stops: [0, 50, 53, 91]
+            },
+          },
+          labels: ['Average Results'],
+          title: {
+        text: 'Efficiency level',
+        align: 'center',
+      
+        style: {
+          color: '#222'
+        
+        },
+        marginTop: 100
+        
+      }
+        };
+      
+        // Initialize the radial bar chart
+        var radialBarChart = new ApexCharts(document.querySelector("#radialBarChart"), radialBarOptions);
+        radialBarChart.render();
+      });
+  function navigateTobull() {
+  window.location.href = 'Equip.html';
+  }
+  function navigateToexcavator() {
+    window.location.href = 'excavator.html';
+  }
+  function navigateTocrane() {
+    window.location.href = 'crane.html';
+  }
+  function navigateToconcretemixer() {
+    window.location.href = 'concretemixer.html';
+  }
+  function navigateToconcretepump() {
+    window.location.href = 'concretepump.html';
+  }
+      </script>
+      
+    
+</body>
+
+</html>

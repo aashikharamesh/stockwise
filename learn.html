@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Market Learning</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+
+
+<body class="bg-gray-100  h-screen">
+
+    <div class="bg-gray-800 text-white ">
+        <div class="container flex justify-center items-center">
+            <div class="flex justify-between w-2/6">
+                <img src="logo.png" class="px-4 mt-2 h-16 w-46 ">
+
+            </div>
+            <!-- Search Box -->
+            <div class="flex justify-center items-center w-96">
+                <div class="relative">
+                    <input type="text" placeholder="Search"
+                        class="pl-10 pr-4 py-2 bg-gray-700 rounded-lg focus:outline-none focus:bg-white-900">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center">
+                        <i class="fas fa-search text-gray-400"></i>
+                    </span>
+                </div>
+            </div>
+
+
+            <!--verti-->
+            <div class="flex justify-end ml-auto mr-4 ">
+                <div class="flex justify-end space-x-6 ">
+                    <a href="#" class="flex justify-end hover:text-gray-300 ml-auto">
+                        <i class="fas fa-blog text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+                    <a href="#" class="flex justify-end hover:text-gray-300">
+                        <i class="fas fa-bell text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+                    <a href="#" class="flex justify-end hover:text-gray-300">
+                        <i class="fas fa-user text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+
+
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    </div>
+
+
+    <!-- User Profile -->
+
+    <div class="flex ">
+
+        <!-- Vertical Navbar -->
+        <nav class="bg-gray-800 w-56 h-auto">
+            <ul class="py-4">
+
+                <li>
+                    <a href="index.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300 r0unded-md">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Explore</a>
+                </li>
+                <li>
+                    <a href="stocks.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Stocks</a>
+                </li>
+
+                <li>
+                    <a href="learn.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Learnings</a>
+                </li>
+
+                <li>
+                    <a href="portfolio.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Portfolio</a>
+                </li>
+                
+            </ul>
+        </nav>
+
+
+        <section class="bg-white p-8 mb-4 mr-4 flex-1 shadow-md m-4">
+            <h2 class="text-xl font-bold mb-4">Terms Explanation</h2>
+            <ul id="term-list" class="list-disc pl-6">
+                <!-- Stock market terms will be added here -->
+                <li><strong>Stock:</strong> A type of security that signifies ownership in a corporation and represents
+                    a claim on part of the corporation's assets and earnings.</li>
+                <li><strong>Dividend:</strong> A distribution of a portion of a company's earnings, decided by the board
+                    of directors, to a class of its shareholders.</li>
+                <li><strong>Bull Market:</strong> A financial market characterized by rising asset prices and optimism
+                    among investors.</li>
+                <li><strong>Bear Market:</strong> A financial market characterized by falling asset prices and a
+                    pessimistic sentiment among investors.</li>
+                <li><strong>Index:</strong> A statistical measure representing a group of securities, used to track the
+                    performance of a specific market segment.</li>
+                <li><strong>Volatility:</strong> A statistical measure of the dispersion of returns for a given security
+                    or market index, indicating the level of risk and uncertainty.</li>
+                <li><strong>Liquidity:</strong> The degree to which an asset or security can be quickly bought or sold
+                    in the market without significantly affecting its price.</li>
+                <!-- Add more terms as needed -->
+            </ul>
+        </section>
+
+        <section class="bg-white p-8 mb-4 mr-4 flex-1 shadow-md m-4 w-82">
+            <h2 class="text-xl font-bold mb-4">Videos</h2>
+            <div id="video-list" class="space-y-4">
+                <!-- Recommended videos will be added here -->
+                <div class="video-item">
+                    <h3 class="font-semibold m-2">Basics of Stock Market For Beginners</h3>
+                    <iframe class="w-full" width="560" height="315" src="https://www.youtube.com/embed/Xn7KWR9EOGQ"
+                        frameborder="0" allowfullscreen></iframe>
+
+                </div>
+                <div class="video-item">
+                    <h3 class="font-semibold m-2">Option Trading For Beginners</h3>
+                    <iframe class="w-full" width="560" height="315" src="https://www.youtube.com/embed/M86YwBWxygI"
+                        frameborder="0" allowfullscreen></iframe>
+
+                </div>
+                <!-- Add more videos as needed -->
+            </div>
+        </section>
+
+        <section class="bg-white p-8 flex-1 shadow-md m-4">
+            <h2 class="text-xl font-bold mb-4">Podcasts</h2>
+            <div id="podcast-list">
+                <!-- Recommended podcasts will be added here -->
+                <div class="podcast-item">
+                    <h3 class="font-semibold mb-4">Investing for the Next Generation:A Conversion with Matthew</h3>
+                    <a href="https://open.spotify.com/episode/3zr6KQKBtFMoYmm7WDegPQ?si=NQPzNWvLQOGvBWPwdffVIg"
+                        target="_blank" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded ">
+                        Click here
+                    </a>
+
+
+                </div>
+                <div class="podcast-item">
+                    <h3 class="font-semibold mt-4 mb-4">Analyzing the top companies of the Year</h3>
+                    <a href="https://open.spotify.com/episode/2j1qHWSuqkxnMhRuZ6DRPW?si=NdLbvu8QSamXqCHJGl4sYw"
+                        target="_blank" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded ">
+                        Click here
+                    </a>
+
+
+                </div>
+                <div class="podcast-item">
+                    <h3 class="font-semibold"></h3>
+
+                </div>
+                <!-- Add more podcasts as needed -->
+            </div>
+        </section>
+
+</body>
+
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css">
+    <style>
+        /* Styles here */
+        .login-container {
+            background-image: url('bg-2.jpg');
+            /* Replace 'background.jpg' with your image path */
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box {
+            background-color: #fff;
+            /* White background color */
+            border-radius: 10px;
+            /* Rounded corners */
+            padding: 40px;
+            /* Padding inside the box */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            /* Shadow effect */
+            max-width: 400px;
+            /* Limit box width */
+            width: 100%;
+            /* Full width */
+        }
+
+        .logo {
+            text-align: center;
+        }
+
+        .logo img {
+            width: 100px;
+            /* Adjust size as needed */
+            height: auto;
+            margin-left: 110px;
+            margin-bottom: 20px;
+            /* Margin to separate logo from input fields */
+        }
+
+        .form-input {
+            margin-bottom: 20px;
+        }
+
+        .form-input label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            /* Text color for labels */
+        }
+
+        .form-input input[type="text"],
+        .form-input input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+
+            /* Green color */
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #2967b8;
+            /* Darker green color on hover */
+        }
+
+        .register-link {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .register-link a {
+            color: #333;
+            /* Text color for register link */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo">
+                <img src="logob.png" alt="Logo">
+            </div>
+            <form id="login-form">
+                <div class="form-input">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                </div>
+                <div class="form-input">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="submit-btn bg-gray-800">Login</button>
+            </form>
+            <div class="register-link font-bold text-sm text-blue-500 hover:text-blue-800 ">
+                Don't have an account?
+                <a href="register.html">Register here</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('login-form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+
+            // Simulated login logic (replace with actual authentication logic)
+            if (username === 'aashikha' && password === 'password') {
+                // Successful login
+                alert('Login successful!');
+                window.location.href = './index.html';
+                // Redirect to dashboard or another page
+            } else {
+                // Failed login
+                alert('Invalid username or password. Please try again.');
+                // Clear input fields
+                document.getElementById('username').value = '';
+                document.getElementById('password').value = '';
+            }
+        });
+    </script>
+
+</body>
+
+</html>

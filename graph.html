@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quarterly and Annual Investment and Profit Graph</title>
+    <!-- Include ApexCharts library -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+
+<body>
+    <div id="chart"></div>
+    <input type="radio" name="dataOption" id="showQuarterlyData">
+    <label for="showQuarterlyData">Quarterly</label>
+    <input type="radio" name="dataOption" id="showAnnualData">
+    <label for="showAnnualData">Annual</label>
+
+    <script>
+        // Data for the chart
+        const emptyData = Array(12).fill(null);
+        const monthlyInvestmentData = [5000, 6000, 7000, 8000, 9000, 10000, 11000, 12000, 13000, 14000, 15000, 16000];
+        const monthlyProfitData = [2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 11000, 12000, 13000];
+
+        // Options for the chart
+        const options = {
+            chart: {
+                type: 'bar',
+                height: '400px'
+            },
+            xaxis: {
+                categories: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+            },
+            colors: ['#2ecc71', '#3498db', '#e74c3c', '#f39c12'],
+            plotOptions: {
+                bar: {
+                    horizontal: false,
+                    columnWidth: '50%'
+                }
+            },
+            legend: {
+                position: 'top'
+            },
+            dataLabels: {
+                enabled: false
+            },
+            series: [{
+                name: 'Monthly Investment',
+                data: monthlyInvestmentData
+            }, {
+                name: 'Monthly Profit',
+                data: monthlyProfitData
+            }]
+        };
+
+        // Initialize the chart
+        const chart = new ApexCharts(document.querySelector("#chart"), options);
+
+        // Render the chart
+        chart.render();
+
+        // Function to update chart data based on radio button selection
+        function updateChartData() {
+            const showQuarterlyData = document.getElementById('showQuarterlyData').checked;
+            const showAnnualData = document.getElementById('showAnnualData').checked;
+
+            let series = [];
+
+            if (showQuarterlyData) {
+                series.push({
+                    name: 'Quarterly Investment',
+                    data: [18000, 36000, 54000, 72000]
+                }, {
+                    name: 'Quarterly Profit',
+                    data: [7000, 14000, 21000, 28000]
+                });
+                // Set x-axis categories for quarterly data
+                chart.updateOptions({
+                    xaxis: {
+                        categories: ['Q1', 'Q2', 'Q3', 'Q4']
+                    }
+                });
+            }
+
+            if (showAnnualData) {
+                series.push({
+                    name: 'Yearly Investment',
+                    data: [40000,60000, 72000, 84000, 96000]
+                }, {
+                    name: 'Yearly Profit',
+                    data: [20000,24000, 36000, 48000, 60000]
+                });
+                // Set x-axis categories for annual data
+                chart.updateOptions({
+                    xaxis: {
+                        categories: ['Y1', 'Y2', 'Y3', 'Y4','Y5']
+                    }
+                });
+            }
+
+            // Update the series in the chart
+            chart.updateSeries(series);
+
+            // Remove monthly data series if either quarterly or annual data is selected
+            if (showQuarterlyData || showAnnualData) {
+                chart.hideSeries(['Monthly Investment', 'Monthly Profit']);
+            } else {
+                chart.showSeries(['Monthly Investment', 'Monthly Profit']);
+            }
+        }
+
+        // Add event listeners to radio buttons
+        document.getElementById('showQuarterlyData').addEventListener('change', updateChartData);
+        document.getElementById('showAnnualData').addEventListener('change', updateChartData);
+    </script>
+</body>
+
+</html>

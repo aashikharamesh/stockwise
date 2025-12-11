@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Recommendation</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="bg-gray-800 text-white">
+        <div class="container flex justify-center items-center">
+            <div class="flex justify-between w-2/6">
+                <img src="logo.png" class="px-4 mt-2 h-16 w-46 ">
+
+            </div>
+            <!-- Search Box -->
+            <div class="flex justify-center items-center w-96">
+                <div class="relative">
+                    <input type="text" placeholder="Search"
+                        class="pl-10 pr-4 py-2 bg-gray-700 rounded-lg focus:outline-none focus:bg-white-900">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center">
+                        <i class="fas fa-search text-gray-400"></i>
+                    </span>
+                </div>
+            </div>
+
+
+            <!--verti-->
+            <div class="flex justify-end ml-auto mr-4 ">
+                <div class="flex justify-end space-x-6 ">
+                    <a href="#" class="flex justify-end hover:text-gray-300 ml-auto">
+                        <i class="fas fa-blog text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+                    <a href="#" class="flex justify-end hover:text-gray-300">
+                        <i class="fas fa-bell text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+                    <a href="#" class="flex justify-end hover:text-gray-300">
+                        <i class="fas fa-user text-lg"></i>
+                        <span class="ml-auto"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class=" flex ">
+        <!-- Vertical Navbar -->
+        <nav class="bg-gray-800 w-56 h-screen">
+            <ul class="py-4">
+                <li>
+                    <a href="index.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300 r0unded-md">Home</a>
+                </li>
+                <li>
+                    <a href="explore.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Explore</a>
+                </li>
+                <li>
+                    <a href="stocks.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Stocks</a>
+                </li>
+
+
+                <li>
+                    <a href="learn.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Learnings</a>
+                </li>
+                <li>
+                    <a href="portfolio.html"
+                        class="m-2 block py-2 px-4 text-lg text-white hover:bg-gray-700 transform hover:scale-105 transition duration-300">Portfolio</a>
+                </li>
+                
+            </ul>
+        </nav>
+
+        <div class="ml-64 p-8 ">
+            <h1 class="text-center text-3xl font-bold mb-4">Stocks Recommendation</h1>
+
+
+
+            <form id="stock-filter-form" class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-md">
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="sector">Sector:</label>
+                    <select id="sector"
+                        class="w-full border border-gray-300 rounded-md shadow-sm focus:ring focus:ring-indigo-200 focus:ring-opacity-50">
+                        <option value="Agricultural">Agricultural</option>
+                        <option value="Healthcare">Healthcare</option>
+                        <option value="Financials">Financials</option>
+                        <option value="Financials">Banking</option>
+                        <option value="Financials">Industry</option>
+                        <option value="Financials">Media & Entertainment</option>
+                        <option value="Financials">Textiles</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="market">Market Cap:</label>
+                    <select id="market"
+                        class="w-full border border-gray-300 rounded-md shadow-sm focus:ring focus:ring-indigo-200 focus:ring-opacity-50">
+                        <option value="Mid">Mid</option>
+                        <option value="Average">Average</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="index">Index:</label>
+                    <select id="index"
+                        class="w-full border border-gray-300 rounded-md shadow-sm focus:ring focus:ring-indigo-200 focus:ring-opacity-50">
+                        <option value="BSE">BSE</option>
+                        <option value="NSE">NSE</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-bold mb-2" for="risk-level">Risk Level:</label>
+                    <select id="risk-level"
+                        class="w-full border border-gray-300 rounded-md shadow-sm focus:ring focus:ring-indigo-200 focus:ring-opacity-50">
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                </div>
+                <button type="submit"
+                    class="w-full bg-gray-800 hover:bg-blue-800 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline">Submit</button>
+            </form>
+
+            <div id="stock-table-container" class=" mt-8"></div>
+
+            <script src="app.js"></script>
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>

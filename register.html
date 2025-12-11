@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 h-screen flex items-center justify-center">
+    <div class="max-w-md w-full">
+
+        <form class="bg-white shadow-md rounded px-8 pt-6 pb-8 mb-4" id="register-form">
+            <div class="logo">
+                <img src="logob.png" alt="Logo">
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="username">
+                    Username
+                </label>
+                <input
+                    class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    id="username" type="text" placeholder="Username" required>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="email">
+                    Email
+                </label>
+                <input
+                    class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    id="email" type="email" placeholder="Email" required>
+            </div>
+            <div class="mb-6">
+                <label class="block text-gray-700 text-sm font-bold mb-2" for="password">
+                    Password
+                </label>
+                <input
+                    class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+                    id="password" type="password" placeholder="*********" required>
+            </div>
+            <div class="flex items-center justify-between">
+                <button
+                    class="bg-gray-800 hover:bg-blue-800 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline"
+                    type="submit">
+                    Register
+                </button>
+                <div class="text-center mt-4  font-bold text-sm text-blue-500 hover:text-blue-800 mr-4 mb-4">
+                    Already have an account?
+                    <a href="login.html">
+                        Login here!
+                    </a>
+                </div>
+            </div>
+        </form>
+
+    </div>
+    <script>
+        document.getElementById('register-form').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const username = document.getElementById('username').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            // Perform registration logic here, e.g., send a request to the server
+            console.log('Registering with username:', username, 'email:', email, 'and password:', password);
+
+            // For now, let's just simulate a successful registration
+            alert('Registration successful! Redirecting to login page.');
+            window.location.href = 'login.html';
+        });
+    </script>
+    <style>
+        body {
+            background-image: url('bg-2.jpg');
+            /* Replace 'background.jpg' with your image path */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .logo {
+            text-align: center;
+        }
+
+        .logo img {
+            width: 120px;
+            /* Adjust size as needed */
+            height: 90px;
+            margin-left: 130px;
+            margin-bottom: 20px;
+            /* Margin to separate logo from input fields */
+        }
+
+        .form-input {
+            margin-bottom: 20px;
+        }
+
+        .form-input label {
+            display: block;
+            margin-bottom: 5px;
+            color: #333;
+            /* Text color for labels */
+        }
+
+        .form-input input[type="text"],
+        .form-input input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+
+            /* Green color */
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #2967b8;
+            /* Darker green color on hover */
+        }
+
+        .register-link {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .register-link a {
+            color: #333;
+            /* Text color for register link */
+        }
+    </style>
+</body>
+
+</html>
